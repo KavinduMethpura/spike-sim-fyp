@@ -612,6 +612,9 @@ void processor_t::disasm(insn_t insn)
   }
 }
 
+
+
+//=================================
 void processor_t::reset_context_counters()
 {
   ctx_switch_count = 0;
